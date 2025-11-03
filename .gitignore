@@ -1,0 +1,9 @@
+
+.idea
+*.pyc
+\#*\#
+
+*~
+build/
+dist/
+v1pysdk.egg-info/
